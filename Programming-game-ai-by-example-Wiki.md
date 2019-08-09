@@ -1,5 +1,3 @@
-Welcome to the programming-game-ai-by-example wiki!
-====================================================
 Ch2. West World Project
 --------------------------
 1. West World Info In Unity.
