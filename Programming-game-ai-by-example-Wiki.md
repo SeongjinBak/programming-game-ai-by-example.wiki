@@ -21,3 +21,11 @@ Ch2. West World Project
 * You can modify the maximum of other degree of characteristic at Inspector view.
 
 ![w3](https://user-images.githubusercontent.com/41601471/62784853-60cabb00-bafa-11e9-8de3-537034f8d3dc.PNG)
+
+
+
+
+* And, you can also find Elsa's condition out at the Inspector view.
+
+![w4](https://user-images.githubusercontent.com/41601471/62785091-d6368b80-bafa-11e9-8e17-661d74a30715.PNG)
+
