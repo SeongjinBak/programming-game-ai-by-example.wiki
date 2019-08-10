@@ -6,7 +6,8 @@ And the other for Group Steering like Seperation, Cohesion and Alignment.
 
 ---
 # 1. Basic Steering.
-     There are a bird and fruit. bird's target is always fruit so his steering behaviors's aim on the fruit. 
+     There are a bird and fruit. 
+     bird's target is always fruit so his steering behaviors's aim on the fruit. 
 
 ![s0](https://user-images.githubusercontent.com/41601471/62819726-2e6d9c00-bb94-11e9-8542-ef3e1a169bff.PNG)
 
@@ -46,6 +47,7 @@ And the other for Group Steering like Seperation, Cohesion and Alignment.
 
 # 6. Inspector view.
 
-     Of course, you can modify some values of the bird or agents in the scene and check those value out.
+     Of course, you can modify some values of the bird or agents in the scene 
+     and check those value out.
 
 ![s5](https://user-images.githubusercontent.com/41601471/62819754-a936b700-bb94-11e9-84a8-4718a6564860.PNG)
